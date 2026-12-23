@@ -1,0 +1,15 @@
+U1 Toolchange Analyzer — demo_4color.gcode
+Layers: 120   Toolchanges: 479   Tools: T0, T1, T2, T3
+Total filament: 85.695 g   Prime/wipe waste: 2.177 g   Skirt/brim: 0.0 g
+Est. print time: 3.03 h   Est. swap time: 39.9 min
+Same job on a single-nozzle swapper would purge ~71.3 g (at 120.0 mm3/change).
+
+Tool      Filament   Moves    Active  Parked-hot  Max temp
+T0        21.47 g    4800    45.7m     136.0m      215C
+T1        21.51 g    4800    45.3m     136.1m      215C
+T2        21.26 g    4800    45.3m     135.7m      220C
+T3        21.46 g    4800    45.3m     135.3m      225C
+⚠ T0 sits parked-hot ~136.0 min — ooze/stringing risk on resume; consider a lower standby temperature.
+⚠ T1 sits parked-hot ~136.1 min — ooze/stringing risk on resume; consider a lower standby temperature.
+⚠ T2 sits parked-hot ~135.7 min — ooze/stringing risk on resume; consider a lower standby temperature.
+⚠ T3 sits parked-hot ~135.3 min — ooze/stringing risk on resume; consider a lower standby temperature.
