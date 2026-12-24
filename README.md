@@ -1,5 +1,9 @@
 # U1 Toolchange Analyzer
 
+![U1 Toolchange Analyzer demo summary](cover.png)
+
+Verified demo numbers: see [RESULTS.md](RESULTS.md).
+
 **What will a four-toolhead print actually cost you — per head, per gram, per parked-hot minute?**
 
 Snapmaker Orca tells you total filament and total time. It does not tell you
